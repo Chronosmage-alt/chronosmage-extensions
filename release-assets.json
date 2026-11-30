@@ -111,12 +111,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.comix": {
     "apk": {
-      "name": "tachiyomi-en.comix-v1.6.71.apk",
-      "sha256": "748fdcd3050653ed01d02a4369c5c241c601b068bfbe79c21b28df147a7f5aab"
+      "name": "tachiyomi-en.comix-v1.6.72.apk",
+      "sha256": "5170032795161f64347ad8c7e5e2579d11bab82c90626f80a5c007e4b38eef6d"
     },
     "jar": {
-      "name": "tachiyomi-en.comix-v1.6.71.jar",
-      "sha256": "665e634d97dbf125ea1dcd45c404b2b844c8fa4375047a1bf86ece5d5b147d51"
+      "name": "tachiyomi-en.comix-v1.6.72.jar",
+      "sha256": "bd43e1e18ece431b99d0460f17afde42c3399e8bcacd9a3c9af152df48d221af"
     }
   },
   "eu.kanade.tachiyomi.extension.en.mangacloud": {
