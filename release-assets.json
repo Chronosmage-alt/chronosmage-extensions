@@ -69,6 +69,16 @@
       "sha256": "5332c37eb78a8b42f638b19a1cbe5ccb749bb825b3ade730f3e99c60c5b4ef49"
     }
   },
+  "eu.kanade.tachiyomi.extension.all.tachidesk": {
+    "apk": {
+      "name": "tachiyomi-all.tachidesk-v1.6.31.apk",
+      "sha256": "f95c9fd208402f8a59e737dc197fc10b6a606ac7d628b01cf59f9c63cc8affc8"
+    },
+    "jar": {
+      "name": "tachiyomi-all.tachidesk-v1.6.31.jar",
+      "sha256": "24c2ea954771a10f5a51ee4419dc3b6e466cbb020c6e55301d9761e2adc2e1d1"
+    }
+  },
   "eu.kanade.tachiyomi.extension.all.yaoimangaonline": {
     "apk": {
       "name": "tachiyomi-all.yaoimangaonline-v1.6.10.apk",
