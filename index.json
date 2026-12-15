@@ -58,6 +58,39 @@
         ]
       },
       {
+        "name": "Komga",
+        "packageName": "eu.kanade.tachiyomi.extension.all.komga",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/Chronosmage-alt/chronosmage-extensions/main/apk/tachiyomi-all.komga-v1.6.78.apk",
+          "iconUrl": "https://raw.githubusercontent.com/Chronosmage-alt/chronosmage-extensions/main/icons/all.komga.png",
+          "jarUrl": "https://raw.githubusercontent.com/Chronosmage-alt/chronosmage-extensions/main/jar/tachiyomi-all.komga-v1.6.78.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106078",
+        "versionName": "1.6.78",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4508733312114627536",
+            "name": "Komga",
+            "language": "all",
+            "homeUrl": "https://127.0.0.1:25600"
+          },
+          {
+            "id": "8074481155021144106",
+            "name": "Komga (2)",
+            "language": "all",
+            "homeUrl": "https://127.0.0.1:25600"
+          },
+          {
+            "id": "5132811728275817394",
+            "name": "Komga (3)",
+            "language": "all",
+            "homeUrl": "https://127.0.0.1:25600"
+          }
+        ]
+      },
+      {
         "name": "Manga Ball",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaball",
         "resources": {

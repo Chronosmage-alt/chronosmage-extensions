@@ -19,6 +19,16 @@
       "sha256": "1f48fcf6c7bed6efcb622fc960bf5f1db7c8aa68871035d647a8c70a89f5eca3"
     }
   },
+  "eu.kanade.tachiyomi.extension.all.komga": {
+    "apk": {
+      "name": "tachiyomi-all.komga-v1.6.78.apk",
+      "sha256": "af35bf404e916c03307dc0271399fc5185b50aeb433eec2f1179851fd16281b0"
+    },
+    "jar": {
+      "name": "tachiyomi-all.komga-v1.6.78.jar",
+      "sha256": "b318f7a63e336472e72e33f35cbd8b84ea815dd8591d679c87830d2c758b6231"
+    }
+  },
   "eu.kanade.tachiyomi.extension.all.mangaball": {
     "apk": {
       "name": "tachiyomi-all.mangaball-v1.6.17.apk",
