@@ -52,17 +52,17 @@
   "eu.kanade.tachiyomi.extension.all.myreadingmanga": {
     "apk": {
       "name": "tachiyomi-all.myreadingmanga-v1.6.12.apk",
-      "sha256": "292183a75c4ee60b1e8fd969cc7352861e1b0e56376c04c7e3100ecc22b1fa12"
+      "sha256": "6f383892241f97cb988ec1a03366496c5c350cc30f66b840225dc86321c9ffb9"
     },
     "jar": {
       "name": "tachiyomi-all.myreadingmanga-v1.6.12.jar",
-      "sha256": "d88abf02b2afeae703a1d5d176fee4bbde3e604e3947b636e67e591ac1b853ac"
+      "sha256": "4a7231fa9c134fb0f33f9b0f579e6d88718d46063403b4bf62fa628b123ca731"
     }
   },
   "eu.kanade.tachiyomi.extension.all.onisaga": {
     "apk": {
       "name": "tachiyomi-all.onisaga-v1.6.17.apk",
-      "sha256": "adb47feee30e4cc77e2a160ab17323cd0c911b4c74d62c37d7492a762af4b262"
+      "sha256": "b760ba78951cf48d543521773ba607fbe6e3f662a85ea8bba66bbc97d6891d50"
     },
     "jar": {
       "name": "tachiyomi-all.onisaga-v1.6.17.jar",
@@ -82,7 +82,7 @@
   "eu.kanade.tachiyomi.extension.all.yaoimangaonline": {
     "apk": {
       "name": "tachiyomi-all.yaoimangaonline-v1.6.10.apk",
-      "sha256": "123a0697c6ba34fa53aac68f0be4bc4db2e3c1758f6ce0565bc627f1f11997c5"
+      "sha256": "0ab86eff63a229446eb4ebd5917ad8db4c2d843b67ce99dded8929c37bc91810"
     },
     "jar": {
       "name": "tachiyomi-all.yaoimangaonline-v1.6.10.jar",
@@ -152,7 +152,7 @@
   "eu.kanade.tachiyomi.extension.en.mangafox": {
     "apk": {
       "name": "tachiyomi-en.mangafox-v1.6.11.apk",
-      "sha256": "ba2c5f624dc02f07c034763ab7df12f94fdb791a26856e2448f54fac94902a20"
+      "sha256": "6cc0ecca48420713105430190c04486291b0228a232f1bb093962be36154b901"
     },
     "jar": {
       "name": "tachiyomi-en.mangafox-v1.6.11.jar",
@@ -172,7 +172,7 @@
   "eu.kanade.tachiyomi.extension.en.weebcentral": {
     "apk": {
       "name": "tachiyomi-en.weebcentral-v1.6.36.apk",
-      "sha256": "7cf3ba676a245b9c4acc895e26c5b17f451fc24e29015f2c04bc883a9bf73120"
+      "sha256": "437bf85aa782fa8bb44abca41170e2f0d12776fd6bdcc42cd010ccd4f9a1f651"
     },
     "jar": {
       "name": "tachiyomi-en.weebcentral-v1.6.36.jar",
