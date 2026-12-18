@@ -1,192 +1,192 @@
 {
   "eu.kanade.tachiyomi.extension.all.comicklive": {
     "apk": {
-      "name": "tachiyomi-all.comicklive-v1.6.15.apk",
-      "sha256": "0abdc437c1e05a9ab16f1cf7c1f5b2beb8f21751b4642be6e3c1f4ee8b8abb9b"
+      "name": "tachiyomi-all.comicklive-v1.6.16.apk",
+      "sha256": "7f7f9f785eeb00e7636f2218c898a5e98345a5b13ddc224e0de15899e767cfbd"
     },
     "jar": {
-      "name": "tachiyomi-all.comicklive-v1.6.15.jar",
-      "sha256": "c38272fc0b302b64738dd3c48c300d7846e30a61c4f8c94b388a40fe2565ce09"
+      "name": "tachiyomi-all.comicklive-v1.6.16.jar",
+      "sha256": "2d058f54d8a9d5627205b0a4a20846fb95f2bbae94ec291a6e2b2f803d57b4d9"
     }
   },
   "eu.kanade.tachiyomi.extension.all.kagane": {
     "apk": {
-      "name": "tachiyomi-all.kagane-v1.6.49.apk",
-      "sha256": "c59af7ad148aa2ed4f17f441685543858cde42b0d560b7c20e9f8464ed20b34d"
+      "name": "tachiyomi-all.kagane-v1.6.50.apk",
+      "sha256": "88d877930ed32c17d534d6a9f193324e6f4bc49338e04b06ce50b218a48f32ca"
     },
     "jar": {
-      "name": "tachiyomi-all.kagane-v1.6.49.jar",
-      "sha256": "1f48fcf6c7bed6efcb622fc960bf5f1db7c8aa68871035d647a8c70a89f5eca3"
+      "name": "tachiyomi-all.kagane-v1.6.50.jar",
+      "sha256": "6c991dbf28092894d799032a60773c526962b92d032c9311675628dd4ea11420"
     }
   },
   "eu.kanade.tachiyomi.extension.all.komga": {
     "apk": {
-      "name": "tachiyomi-all.komga-v1.6.78.apk",
-      "sha256": "af35bf404e916c03307dc0271399fc5185b50aeb433eec2f1179851fd16281b0"
+      "name": "tachiyomi-all.komga-v1.6.79.apk",
+      "sha256": "8cfbd22090d3ad321e5437c865ca02e25ddb6609fef465e2d332ad81d90f166c"
     },
     "jar": {
-      "name": "tachiyomi-all.komga-v1.6.78.jar",
-      "sha256": "b318f7a63e336472e72e33f35cbd8b84ea815dd8591d679c87830d2c758b6231"
+      "name": "tachiyomi-all.komga-v1.6.79.jar",
+      "sha256": "a21672af4743cf264105d4dc26d61dafca5b601b04984c0db55e51fc66ef0db0"
     }
   },
   "eu.kanade.tachiyomi.extension.all.mangaball": {
     "apk": {
-      "name": "tachiyomi-all.mangaball-v1.6.17.apk",
-      "sha256": "4e252e7a1b1ad6793a4cc7a417807701b7a2d62bcac4469c75d6fd8d5ec358c6"
+      "name": "tachiyomi-all.mangaball-v1.6.18.apk",
+      "sha256": "7af8a632209249709011af48b433b5d9bf97ef5816dec2e4fece3a810beb394a"
     },
     "jar": {
-      "name": "tachiyomi-all.mangaball-v1.6.17.jar",
-      "sha256": "660950dafa9793290938491ea2391a455ba7f4d76c29accf81b8e80c1ae41193"
+      "name": "tachiyomi-all.mangaball-v1.6.18.jar",
+      "sha256": "c161def890370c9e0a31d1be4b3a7713c563f0d822fea9e1aa6052933c384b6c"
     }
   },
   "eu.kanade.tachiyomi.extension.all.mangadex": {
     "apk": {
-      "name": "tachiyomi-all.mangadex-v1.6.12.apk",
-      "sha256": "491ec019a8851bc5a6f37fc79ebdd9f777cbeef7318ac01b5f528851dac71061"
+      "name": "tachiyomi-all.mangadex-v1.6.13.apk",
+      "sha256": "3adfb41ba013541b25bc7556d684b43c6e5bfb7a98e5dd80976960107bddf1b0"
     },
     "jar": {
-      "name": "tachiyomi-all.mangadex-v1.6.12.jar",
-      "sha256": "3e091081aace0b3c78260941ad27d647a0187d143d490d2df3b2935c7c4c8d31"
+      "name": "tachiyomi-all.mangadex-v1.6.13.jar",
+      "sha256": "c5f2800ce3bf502094d338a4f332677dda00771784961532514061b05b56bd4c"
     }
   },
   "eu.kanade.tachiyomi.extension.all.mangafire": {
     "apk": {
-      "name": "tachiyomi-all.mangafire-v1.6.48.apk",
-      "sha256": "a2c1d0dbbd9c0be8eff42f90145817b8654b1d72e5d578f482c649484c3f73d5"
+      "name": "tachiyomi-all.mangafire-v1.6.49.apk",
+      "sha256": "a70823512b3a732718f7869307591c10029b9b08f1af35dd2aa3487f88bfaf30"
     },
     "jar": {
-      "name": "tachiyomi-all.mangafire-v1.6.48.jar",
-      "sha256": "f6ed0b5e5fbb36c9a2ff9c024acc8c4666534466cea882891a4e4b049df9134a"
+      "name": "tachiyomi-all.mangafire-v1.6.49.jar",
+      "sha256": "fcc8b29026ad77b47647a1022a6723843cb36915c03fc910b665ae09d44dea66"
     }
   },
   "eu.kanade.tachiyomi.extension.all.myreadingmanga": {
     "apk": {
-      "name": "tachiyomi-all.myreadingmanga-v1.6.12.apk",
-      "sha256": "6f383892241f97cb988ec1a03366496c5c350cc30f66b840225dc86321c9ffb9"
+      "name": "tachiyomi-all.myreadingmanga-v1.6.13.apk",
+      "sha256": "427c3bd283c2c3a452db5ca44203b0a3280f07fef0730e79584606866506cad7"
     },
     "jar": {
-      "name": "tachiyomi-all.myreadingmanga-v1.6.12.jar",
-      "sha256": "4a7231fa9c134fb0f33f9b0f579e6d88718d46063403b4bf62fa628b123ca731"
+      "name": "tachiyomi-all.myreadingmanga-v1.6.13.jar",
+      "sha256": "bf1ae7cf5285f3d0e7da0947e3c06bef10fa1d1bf2285034ba338dc38834dbe5"
     }
   },
   "eu.kanade.tachiyomi.extension.all.onisaga": {
     "apk": {
-      "name": "tachiyomi-all.onisaga-v1.6.17.apk",
-      "sha256": "b760ba78951cf48d543521773ba607fbe6e3f662a85ea8bba66bbc97d6891d50"
+      "name": "tachiyomi-all.onisaga-v1.6.18.apk",
+      "sha256": "27d1f2b4f260bd3798aedc658c3e729bbe646665c5c7a8fe81397fa6f9843d36"
     },
     "jar": {
-      "name": "tachiyomi-all.onisaga-v1.6.17.jar",
-      "sha256": "5332c37eb78a8b42f638b19a1cbe5ccb749bb825b3ade730f3e99c60c5b4ef49"
+      "name": "tachiyomi-all.onisaga-v1.6.18.jar",
+      "sha256": "06a69a1cf2b589bf3ae4fbe16f5d5ba718e7e9718d7cc54e71a497c3354fda77"
     }
   },
   "eu.kanade.tachiyomi.extension.all.tachidesk": {
     "apk": {
-      "name": "tachiyomi-all.tachidesk-v1.6.35.apk",
-      "sha256": "52ec1986ebb120461460ce21cc47fe8be7d3d30a0052bace17129093d3f2049f"
+      "name": "tachiyomi-all.tachidesk-v1.6.36.apk",
+      "sha256": "c4d5c2225d615d912da021332523002b4a5db640965a7336d0511c4bc0b94354"
     },
     "jar": {
-      "name": "tachiyomi-all.tachidesk-v1.6.35.jar",
-      "sha256": "9e01a4357c8bd3dd31f58ac639f2f6126fa2ec087d997df660dd523d277d4d6f"
+      "name": "tachiyomi-all.tachidesk-v1.6.36.jar",
+      "sha256": "27b8d67a3cf1056b975cf232773c648d59add85b27428af642243e5e6d551d97"
     }
   },
   "eu.kanade.tachiyomi.extension.all.yaoimangaonline": {
     "apk": {
-      "name": "tachiyomi-all.yaoimangaonline-v1.6.10.apk",
-      "sha256": "0ab86eff63a229446eb4ebd5917ad8db4c2d843b67ce99dded8929c37bc91810"
+      "name": "tachiyomi-all.yaoimangaonline-v1.6.11.apk",
+      "sha256": "9108ed7bed7cca7c0a2090232c916699a7e9ce96032757bbb9e38f32ecaff1ca"
     },
     "jar": {
-      "name": "tachiyomi-all.yaoimangaonline-v1.6.10.jar",
-      "sha256": "e0622f35a23c384bc19a8ba4eb346b0959acf55693eeca07d987502e3251b795"
+      "name": "tachiyomi-all.yaoimangaonline-v1.6.11.jar",
+      "sha256": "835d05208e940ce2ab230df1aef2b6dc07d071b66892fc18dc95f54312e2d907"
     }
   },
   "eu.kanade.tachiyomi.extension.en.allanime": {
     "apk": {
-      "name": "tachiyomi-en.allanime-v1.6.41.apk",
-      "sha256": "435689c21bf00b2affca85301b800b775abd862ad592f2e0a915960da7ea1d2f"
+      "name": "tachiyomi-en.allanime-v1.6.42.apk",
+      "sha256": "499d41561dc4e715ad8441ef7e29e16badfac9cadee0b16d5b79da303eb61de6"
     },
     "jar": {
-      "name": "tachiyomi-en.allanime-v1.6.41.jar",
-      "sha256": "a05294d01ef0a9f5cd9d4810b7f1720ae33f3ed98dd058e8c3d9b067ae38ea45"
+      "name": "tachiyomi-en.allanime-v1.6.42.jar",
+      "sha256": "54500050dd6d7ce0e6c83d4584a976aa0b57715e3e958fc0a838e08c7f63e1ca"
     }
   },
   "eu.kanade.tachiyomi.extension.en.asurascans": {
     "apk": {
-      "name": "tachiyomi-en.asurascans-v1.6.79.apk",
-      "sha256": "3b10f8b97c5e50fb88b4817cab90624cebe226cd58095884ca9a497c1748aab6"
+      "name": "tachiyomi-en.asurascans-v1.6.80.apk",
+      "sha256": "b601e5f5a0d0956aa7c7099dee317982be53f57f1227073c89b7da251fc7a394"
     },
     "jar": {
-      "name": "tachiyomi-en.asurascans-v1.6.79.jar",
-      "sha256": "629dbba81bee3f686e794cb166a4338f4771807ec51608e1f520923f07de4d75"
+      "name": "tachiyomi-en.asurascans-v1.6.80.jar",
+      "sha256": "75edaa374e2ace8f712366eb4fa2b2302f126e979e05cfb7f10265d8e8dfc75d"
     }
   },
   "eu.kanade.tachiyomi.extension.en.atsumaru": {
     "apk": {
-      "name": "tachiyomi-en.atsumaru-v1.6.36.apk",
-      "sha256": "b796e000c005e32f1d9512028420b25b8ea649b5f74ee706eccc6bcb7c0897ef"
+      "name": "tachiyomi-en.atsumaru-v1.6.37.apk",
+      "sha256": "bf7c8f296891f9d0cd586d2839f968bd2f1c4d2863019ed562c8d85780cfa103"
     },
     "jar": {
-      "name": "tachiyomi-en.atsumaru-v1.6.36.jar",
-      "sha256": "3526fc0d69d0fc8c9165c33305d7dcac413e275569d4c66b8c19ef727e9c2c6e"
+      "name": "tachiyomi-en.atsumaru-v1.6.37.jar",
+      "sha256": "9c3a24d9d65240651f888bc6e366387a7b1d20677ced1c0e6e801c2cf8533f63"
     }
   },
   "eu.kanade.tachiyomi.extension.en.comix": {
     "apk": {
-      "name": "tachiyomi-en.comix-v1.6.75.apk",
-      "sha256": "5026c8376dfe90647b34a99f4984fb68fa097847eba3583cdd991dec7546b6cc"
+      "name": "tachiyomi-en.comix-v1.6.76.apk",
+      "sha256": "569055e7c46995c63cdd7c873dc21ccd6c0af7e57e3fc1f26ded0f396dd95c6d"
     },
     "jar": {
-      "name": "tachiyomi-en.comix-v1.6.75.jar",
-      "sha256": "c8c16fb39c4573db2267052c26d3e9e32e6b273862f47497c6c7135e017dccf4"
+      "name": "tachiyomi-en.comix-v1.6.76.jar",
+      "sha256": "89f04b36e89a07af219702aac3235699117a2df78af3f469d6609058c7c0cd7e"
     }
   },
   "eu.kanade.tachiyomi.extension.en.mangacloud": {
     "apk": {
-      "name": "tachiyomi-en.mangacloud-v1.6.10.apk",
-      "sha256": "7b069fb75b997f8d1a8064243de851085dadf9f9bbece2a88e5c1be21e4fcb71"
+      "name": "tachiyomi-en.mangacloud-v1.6.11.apk",
+      "sha256": "b7b5d8f5c77ea3d4b45ee6df98581c2c0af3f4ac2409ed1150fc0d53ce95b2d7"
     },
     "jar": {
-      "name": "tachiyomi-en.mangacloud-v1.6.10.jar",
-      "sha256": "0f16ae7dcd062a452e53243044af5eef07920709b89feadddc30fd0c49e83ede"
+      "name": "tachiyomi-en.mangacloud-v1.6.11.jar",
+      "sha256": "d5ee14d4261da10581c88c9889bd7676fbacfcadc02f43b24034f997bf911614"
     }
   },
   "eu.kanade.tachiyomi.extension.en.mangadotnet": {
     "apk": {
-      "name": "tachiyomi-en.mangadotnet-v1.6.39.apk",
-      "sha256": "dc9bb77b1761222cf567f2df263deae5e71a879c52da4574388261237594c375"
+      "name": "tachiyomi-en.mangadotnet-v1.6.40.apk",
+      "sha256": "a9624c695bd4391437270e0702e4de0caaa8d0d82e01b78603433cc7e3a38f83"
     },
     "jar": {
-      "name": "tachiyomi-en.mangadotnet-v1.6.39.jar",
-      "sha256": "95411602add5e580b4d0df0c48e7fd210e64327ee7f7bbed58d29c8c1e335543"
+      "name": "tachiyomi-en.mangadotnet-v1.6.40.jar",
+      "sha256": "cdfb945c47f8f7ebb6d3fbbb664eea7492b9ea436a7384a998f32740498047cb"
     }
   },
   "eu.kanade.tachiyomi.extension.en.mangafox": {
     "apk": {
-      "name": "tachiyomi-en.mangafox-v1.6.11.apk",
-      "sha256": "6cc0ecca48420713105430190c04486291b0228a232f1bb093962be36154b901"
+      "name": "tachiyomi-en.mangafox-v1.6.12.apk",
+      "sha256": "5173409c613d45bddab1d5ca8392fa1e42830fb5d7355c7d71dd12970a1ae6d1"
     },
     "jar": {
-      "name": "tachiyomi-en.mangafox-v1.6.11.jar",
-      "sha256": "476ed5d372efd8888f7a08c1a15b8b8335e4bf7e6ae0a0c8d3b42a565572e23f"
+      "name": "tachiyomi-en.mangafox-v1.6.12.jar",
+      "sha256": "bf93453645fd5297656eff5c1b6ddbfa9b4d1f1166507a316a4aa992fab9a3eb"
     }
   },
   "eu.kanade.tachiyomi.extension.en.toonily": {
     "apk": {
-      "name": "tachiyomi-en.toonily-v1.6.88.apk",
-      "sha256": "0cf1b04d66548506df5c914c7bc634f89fd7b72df2234557cbb0f774fb88c3c8"
+      "name": "tachiyomi-en.toonily-v1.6.89.apk",
+      "sha256": "f8b0dc82db3f807f68bf266dd72c62fe0e3b951261370ebd84d86d329b9bff15"
     },
     "jar": {
-      "name": "tachiyomi-en.toonily-v1.6.88.jar",
-      "sha256": "de3010fda2a1f21869af41ced6402671514db6bf662f6266b52ae54b4f55f17b"
+      "name": "tachiyomi-en.toonily-v1.6.89.jar",
+      "sha256": "0f5751828b9e676624c306442315b922214bfaa358d992a5053579e0de7a7ef2"
     }
   },
   "eu.kanade.tachiyomi.extension.en.weebcentral": {
     "apk": {
-      "name": "tachiyomi-en.weebcentral-v1.6.36.apk",
-      "sha256": "437bf85aa782fa8bb44abca41170e2f0d12776fd6bdcc42cd010ccd4f9a1f651"
+      "name": "tachiyomi-en.weebcentral-v1.6.37.apk",
+      "sha256": "557f1eed441bf61ed381c9abd9b9e3bc4873ea1e647ed2ae75f15a3b360a6f58"
     },
     "jar": {
-      "name": "tachiyomi-en.weebcentral-v1.6.36.jar",
-      "sha256": "619145476a49010dba96fa065d3b4b9dc3d3e59f307a850eeb84c40ca954e452"
+      "name": "tachiyomi-en.weebcentral-v1.6.37.jar",
+      "sha256": "87c28198fdcea1e510507744ce957758deedda46b0443edcd44957a2507a445e"
     }
   }
 }

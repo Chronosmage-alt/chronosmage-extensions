@@ -1,24 +1,24 @@
 {
   "files": {
-    "apk/tachiyomi-all.comicklive-v1.6.15.apk": "0abdc437c1e05a9ab16f1cf7c1f5b2beb8f21751b4642be6e3c1f4ee8b8abb9b",
-    "apk/tachiyomi-all.kagane-v1.6.49.apk": "c59af7ad148aa2ed4f17f441685543858cde42b0d560b7c20e9f8464ed20b34d",
-    "apk/tachiyomi-all.komga-v1.6.78.apk": "af35bf404e916c03307dc0271399fc5185b50aeb433eec2f1179851fd16281b0",
-    "apk/tachiyomi-all.mangaball-v1.6.17.apk": "4e252e7a1b1ad6793a4cc7a417807701b7a2d62bcac4469c75d6fd8d5ec358c6",
-    "apk/tachiyomi-all.mangadex-v1.6.12.apk": "491ec019a8851bc5a6f37fc79ebdd9f777cbeef7318ac01b5f528851dac71061",
-    "apk/tachiyomi-all.mangafire-v1.6.48.apk": "a2c1d0dbbd9c0be8eff42f90145817b8654b1d72e5d578f482c649484c3f73d5",
-    "apk/tachiyomi-all.myreadingmanga-v1.6.12.apk": "6f383892241f97cb988ec1a03366496c5c350cc30f66b840225dc86321c9ffb9",
-    "apk/tachiyomi-all.onisaga-v1.6.17.apk": "b760ba78951cf48d543521773ba607fbe6e3f662a85ea8bba66bbc97d6891d50",
-    "apk/tachiyomi-all.tachidesk-v1.6.35.apk": "52ec1986ebb120461460ce21cc47fe8be7d3d30a0052bace17129093d3f2049f",
-    "apk/tachiyomi-all.yaoimangaonline-v1.6.10.apk": "0ab86eff63a229446eb4ebd5917ad8db4c2d843b67ce99dded8929c37bc91810",
-    "apk/tachiyomi-en.allanime-v1.6.41.apk": "435689c21bf00b2affca85301b800b775abd862ad592f2e0a915960da7ea1d2f",
-    "apk/tachiyomi-en.asurascans-v1.6.79.apk": "3b10f8b97c5e50fb88b4817cab90624cebe226cd58095884ca9a497c1748aab6",
-    "apk/tachiyomi-en.atsumaru-v1.6.36.apk": "b796e000c005e32f1d9512028420b25b8ea649b5f74ee706eccc6bcb7c0897ef",
-    "apk/tachiyomi-en.comix-v1.6.75.apk": "5026c8376dfe90647b34a99f4984fb68fa097847eba3583cdd991dec7546b6cc",
-    "apk/tachiyomi-en.mangacloud-v1.6.10.apk": "7b069fb75b997f8d1a8064243de851085dadf9f9bbece2a88e5c1be21e4fcb71",
-    "apk/tachiyomi-en.mangadotnet-v1.6.39.apk": "dc9bb77b1761222cf567f2df263deae5e71a879c52da4574388261237594c375",
-    "apk/tachiyomi-en.mangafox-v1.6.11.apk": "6cc0ecca48420713105430190c04486291b0228a232f1bb093962be36154b901",
-    "apk/tachiyomi-en.toonily-v1.6.88.apk": "0cf1b04d66548506df5c914c7bc634f89fd7b72df2234557cbb0f774fb88c3c8",
-    "apk/tachiyomi-en.weebcentral-v1.6.36.apk": "437bf85aa782fa8bb44abca41170e2f0d12776fd6bdcc42cd010ccd4f9a1f651",
+    "apk/tachiyomi-all.comicklive-v1.6.16.apk": "7f7f9f785eeb00e7636f2218c898a5e98345a5b13ddc224e0de15899e767cfbd",
+    "apk/tachiyomi-all.kagane-v1.6.50.apk": "88d877930ed32c17d534d6a9f193324e6f4bc49338e04b06ce50b218a48f32ca",
+    "apk/tachiyomi-all.komga-v1.6.79.apk": "8cfbd22090d3ad321e5437c865ca02e25ddb6609fef465e2d332ad81d90f166c",
+    "apk/tachiyomi-all.mangaball-v1.6.18.apk": "7af8a632209249709011af48b433b5d9bf97ef5816dec2e4fece3a810beb394a",
+    "apk/tachiyomi-all.mangadex-v1.6.13.apk": "3adfb41ba013541b25bc7556d684b43c6e5bfb7a98e5dd80976960107bddf1b0",
+    "apk/tachiyomi-all.mangafire-v1.6.49.apk": "a70823512b3a732718f7869307591c10029b9b08f1af35dd2aa3487f88bfaf30",
+    "apk/tachiyomi-all.myreadingmanga-v1.6.13.apk": "427c3bd283c2c3a452db5ca44203b0a3280f07fef0730e79584606866506cad7",
+    "apk/tachiyomi-all.onisaga-v1.6.18.apk": "27d1f2b4f260bd3798aedc658c3e729bbe646665c5c7a8fe81397fa6f9843d36",
+    "apk/tachiyomi-all.tachidesk-v1.6.36.apk": "c4d5c2225d615d912da021332523002b4a5db640965a7336d0511c4bc0b94354",
+    "apk/tachiyomi-all.yaoimangaonline-v1.6.11.apk": "9108ed7bed7cca7c0a2090232c916699a7e9ce96032757bbb9e38f32ecaff1ca",
+    "apk/tachiyomi-en.allanime-v1.6.42.apk": "499d41561dc4e715ad8441ef7e29e16badfac9cadee0b16d5b79da303eb61de6",
+    "apk/tachiyomi-en.asurascans-v1.6.80.apk": "b601e5f5a0d0956aa7c7099dee317982be53f57f1227073c89b7da251fc7a394",
+    "apk/tachiyomi-en.atsumaru-v1.6.37.apk": "bf7c8f296891f9d0cd586d2839f968bd2f1c4d2863019ed562c8d85780cfa103",
+    "apk/tachiyomi-en.comix-v1.6.76.apk": "569055e7c46995c63cdd7c873dc21ccd6c0af7e57e3fc1f26ded0f396dd95c6d",
+    "apk/tachiyomi-en.mangacloud-v1.6.11.apk": "b7b5d8f5c77ea3d4b45ee6df98581c2c0af3f4ac2409ed1150fc0d53ce95b2d7",
+    "apk/tachiyomi-en.mangadotnet-v1.6.40.apk": "a9624c695bd4391437270e0702e4de0caaa8d0d82e01b78603433cc7e3a38f83",
+    "apk/tachiyomi-en.mangafox-v1.6.12.apk": "5173409c613d45bddab1d5ca8392fa1e42830fb5d7355c7d71dd12970a1ae6d1",
+    "apk/tachiyomi-en.toonily-v1.6.89.apk": "f8b0dc82db3f807f68bf266dd72c62fe0e3b951261370ebd84d86d329b9bff15",
+    "apk/tachiyomi-en.weebcentral-v1.6.37.apk": "557f1eed441bf61ed381c9abd9b9e3bc4873ea1e647ed2ae75f15a3b360a6f58",
     "icons/all.comicklive.png": "8556e5b2aa27917e60143de7516b71d891f7019d9acc49b50113cdd6355c7705",
     "icons/all.kagane.png": "19f03239c8ec4a82c9f3e4035315f7813ce40abfc213ebeb19bd11f797df9fea",
     "icons/all.komga.png": "fc733b1d72f879c29bf843a1231a4fd4d2fa0ea28615625bc35857a204125aa0",
@@ -38,107 +38,107 @@
     "icons/en.mangafox.png": "6ad8cf6a7c4a195314e6aefd9bb7ecfbbad830f487e92f73a08ba09453c3cd9b",
     "icons/en.toonily.png": "0d7c9416e19a873182b8c05e02e38281bcb786fc7eff8698ae860c28af88bc95",
     "icons/en.weebcentral.png": "25b4f38efe3dcd4ae9571cd14a3d4cec37edb16b9c2441e466cc192f6e4e880e",
-    "index.json": "db88f39edcf34d78ca9e7c99fc0815e271095becddd71434c2e640ebece691e3",
-    "index.pb": "f5d43d959ad0bd73b4c45fb4f0caf897eacfbce6a860f065b363043ae76987d2",
-    "jar/tachiyomi-all.comicklive-v1.6.15.jar": "c38272fc0b302b64738dd3c48c300d7846e30a61c4f8c94b388a40fe2565ce09",
-    "jar/tachiyomi-all.kagane-v1.6.49.jar": "1f48fcf6c7bed6efcb622fc960bf5f1db7c8aa68871035d647a8c70a89f5eca3",
-    "jar/tachiyomi-all.komga-v1.6.78.jar": "b318f7a63e336472e72e33f35cbd8b84ea815dd8591d679c87830d2c758b6231",
-    "jar/tachiyomi-all.mangaball-v1.6.17.jar": "660950dafa9793290938491ea2391a455ba7f4d76c29accf81b8e80c1ae41193",
-    "jar/tachiyomi-all.mangadex-v1.6.12.jar": "3e091081aace0b3c78260941ad27d647a0187d143d490d2df3b2935c7c4c8d31",
-    "jar/tachiyomi-all.mangafire-v1.6.48.jar": "f6ed0b5e5fbb36c9a2ff9c024acc8c4666534466cea882891a4e4b049df9134a",
-    "jar/tachiyomi-all.myreadingmanga-v1.6.12.jar": "4a7231fa9c134fb0f33f9b0f579e6d88718d46063403b4bf62fa628b123ca731",
-    "jar/tachiyomi-all.onisaga-v1.6.17.jar": "5332c37eb78a8b42f638b19a1cbe5ccb749bb825b3ade730f3e99c60c5b4ef49",
-    "jar/tachiyomi-all.tachidesk-v1.6.35.jar": "9e01a4357c8bd3dd31f58ac639f2f6126fa2ec087d997df660dd523d277d4d6f",
-    "jar/tachiyomi-all.yaoimangaonline-v1.6.10.jar": "e0622f35a23c384bc19a8ba4eb346b0959acf55693eeca07d987502e3251b795",
-    "jar/tachiyomi-en.allanime-v1.6.41.jar": "a05294d01ef0a9f5cd9d4810b7f1720ae33f3ed98dd058e8c3d9b067ae38ea45",
-    "jar/tachiyomi-en.asurascans-v1.6.79.jar": "629dbba81bee3f686e794cb166a4338f4771807ec51608e1f520923f07de4d75",
-    "jar/tachiyomi-en.atsumaru-v1.6.36.jar": "3526fc0d69d0fc8c9165c33305d7dcac413e275569d4c66b8c19ef727e9c2c6e",
-    "jar/tachiyomi-en.comix-v1.6.75.jar": "c8c16fb39c4573db2267052c26d3e9e32e6b273862f47497c6c7135e017dccf4",
-    "jar/tachiyomi-en.mangacloud-v1.6.10.jar": "0f16ae7dcd062a452e53243044af5eef07920709b89feadddc30fd0c49e83ede",
-    "jar/tachiyomi-en.mangadotnet-v1.6.39.jar": "95411602add5e580b4d0df0c48e7fd210e64327ee7f7bbed58d29c8c1e335543",
-    "jar/tachiyomi-en.mangafox-v1.6.11.jar": "476ed5d372efd8888f7a08c1a15b8b8335e4bf7e6ae0a0c8d3b42a565572e23f",
-    "jar/tachiyomi-en.toonily-v1.6.88.jar": "de3010fda2a1f21869af41ced6402671514db6bf662f6266b52ae54b4f55f17b",
-    "jar/tachiyomi-en.weebcentral-v1.6.36.jar": "619145476a49010dba96fa065d3b4b9dc3d3e59f307a850eeb84c40ca954e452",
-    "release-assets.json": "f178f30a65bd310d62494af8745822ed707be0fff23047663e50867b23b59dea"
+    "index.json": "8c1a8f8dd534ab835be5eefde8ff01ca888df5813cf02b8e5c3e74fcb3593684",
+    "index.pb": "3484d20e35736c9463878c405178d672d773df8533432726e2e45b752b07a6f7",
+    "jar/tachiyomi-all.comicklive-v1.6.16.jar": "2d058f54d8a9d5627205b0a4a20846fb95f2bbae94ec291a6e2b2f803d57b4d9",
+    "jar/tachiyomi-all.kagane-v1.6.50.jar": "6c991dbf28092894d799032a60773c526962b92d032c9311675628dd4ea11420",
+    "jar/tachiyomi-all.komga-v1.6.79.jar": "a21672af4743cf264105d4dc26d61dafca5b601b04984c0db55e51fc66ef0db0",
+    "jar/tachiyomi-all.mangaball-v1.6.18.jar": "c161def890370c9e0a31d1be4b3a7713c563f0d822fea9e1aa6052933c384b6c",
+    "jar/tachiyomi-all.mangadex-v1.6.13.jar": "c5f2800ce3bf502094d338a4f332677dda00771784961532514061b05b56bd4c",
+    "jar/tachiyomi-all.mangafire-v1.6.49.jar": "fcc8b29026ad77b47647a1022a6723843cb36915c03fc910b665ae09d44dea66",
+    "jar/tachiyomi-all.myreadingmanga-v1.6.13.jar": "bf1ae7cf5285f3d0e7da0947e3c06bef10fa1d1bf2285034ba338dc38834dbe5",
+    "jar/tachiyomi-all.onisaga-v1.6.18.jar": "06a69a1cf2b589bf3ae4fbe16f5d5ba718e7e9718d7cc54e71a497c3354fda77",
+    "jar/tachiyomi-all.tachidesk-v1.6.36.jar": "27b8d67a3cf1056b975cf232773c648d59add85b27428af642243e5e6d551d97",
+    "jar/tachiyomi-all.yaoimangaonline-v1.6.11.jar": "835d05208e940ce2ab230df1aef2b6dc07d071b66892fc18dc95f54312e2d907",
+    "jar/tachiyomi-en.allanime-v1.6.42.jar": "54500050dd6d7ce0e6c83d4584a976aa0b57715e3e958fc0a838e08c7f63e1ca",
+    "jar/tachiyomi-en.asurascans-v1.6.80.jar": "75edaa374e2ace8f712366eb4fa2b2302f126e979e05cfb7f10265d8e8dfc75d",
+    "jar/tachiyomi-en.atsumaru-v1.6.37.jar": "9c3a24d9d65240651f888bc6e366387a7b1d20677ced1c0e6e801c2cf8533f63",
+    "jar/tachiyomi-en.comix-v1.6.76.jar": "89f04b36e89a07af219702aac3235699117a2df78af3f469d6609058c7c0cd7e",
+    "jar/tachiyomi-en.mangacloud-v1.6.11.jar": "d5ee14d4261da10581c88c9889bd7676fbacfcadc02f43b24034f997bf911614",
+    "jar/tachiyomi-en.mangadotnet-v1.6.40.jar": "cdfb945c47f8f7ebb6d3fbbb664eea7492b9ea436a7384a998f32740498047cb",
+    "jar/tachiyomi-en.mangafox-v1.6.12.jar": "bf93453645fd5297656eff5c1b6ddbfa9b4d1f1166507a316a4aa992fab9a3eb",
+    "jar/tachiyomi-en.toonily-v1.6.89.jar": "0f5751828b9e676624c306442315b922214bfaa358d992a5053579e0de7a7ef2",
+    "jar/tachiyomi-en.weebcentral-v1.6.37.jar": "87c28198fdcea1e510507744ce957758deedda46b0443edcd44957a2507a445e",
+    "release-assets.json": "54de08693f9d9cc8a327b6b7b3c23a75402a84181447002e3cfd678a5c8cc3ba"
   },
   "key": "918d2fe323ac2b62843ff2eda81a5d76923e5b402ca1349c3408accd0c52aded",
   "modules": {
     ":src:all:comicklive": {
-      "hash": "3fb095f2bc7d0de788bf514291dffb29080804265964a6d580f3d7f207c2d05b",
+      "hash": "d237d7549115c7946356e429e3cb3fcf46ec51aeab36754bbc3981834905004f",
       "package": "eu.kanade.tachiyomi.extension.all.comicklive"
     },
     ":src:all:kagane": {
-      "hash": "0e28ee956efa55017d8e991bbbaf7e3292dae9d5858f962717c66205315970db",
+      "hash": "fa1fd81ebd51b61aea1a90308ca6a268cdb10399ff4406f9ddef07426df63a49",
       "package": "eu.kanade.tachiyomi.extension.all.kagane"
     },
     ":src:all:komga": {
-      "hash": "ef74ade4f70b7844516ae3519c3b68285f4c365b18bf2c228f21d85608a8d562",
+      "hash": "f0e8b2f42fbdcfd38dbe8bd8b9bbfac7ee31e4a30aad9d04ffd824a9bdba92d6",
       "package": "eu.kanade.tachiyomi.extension.all.komga"
     },
     ":src:all:mangaball": {
-      "hash": "f7160b7b9a1e6ec5988546ff9836d55f5ea46a65eff5b6eb4ced003793580c2d",
+      "hash": "6bc2ab21bf311354ea7231429b8c19eeb388271b93fdd2d777ba2d1af4cefb50",
       "package": "eu.kanade.tachiyomi.extension.all.mangaball"
     },
     ":src:all:mangadex": {
-      "hash": "0fb3f30fc5d257f826e242747c527ec89286fb364b8ff1a30bebb13c7de81dba",
+      "hash": "ed16b872ae0ab54b533e9fc17bb5f54f37e904003811fc3ea32f651b5a4e4126",
       "package": "eu.kanade.tachiyomi.extension.all.mangadex"
     },
     ":src:all:mangadotnet": {
-      "hash": "8bd06d18de37f1fc32265a1404fce145342371183337edcf2f9ad06ae9ce15df",
+      "hash": "f21d6e9e37fd5575adad2aebfa9d9815d2dfcd69d4f996b7acb77a5340def340",
       "package": "eu.kanade.tachiyomi.extension.en.mangadotnet"
     },
     ":src:all:mangafire": {
-      "hash": "adebaa951dc129aa657bccf2f0e55e51af75e5d211797b2e8399e19cf1fc5cec",
+      "hash": "17e9ef7313eb0473bf7af656822cbcabf469a6e54e6d436817e364db020e9956",
       "package": "eu.kanade.tachiyomi.extension.all.mangafire"
     },
     ":src:all:myreadingmanga": {
-      "hash": "e667008e5a26407f7e7c52bed8e0821d28243630564bfc9dbbe6ed03d2141e10",
+      "hash": "78cc6738cd94ca51f2dd2f7960d956a1096e8d5b818dd740745a7346153d2fba",
       "package": "eu.kanade.tachiyomi.extension.all.myreadingmanga"
     },
     ":src:all:onisaga": {
-      "hash": "cd981b9c3adeb52d130985d07c06f2ff2997817e9abca2d2d189b76dff941472",
+      "hash": "598afdfec4b33e65e6c418f7343a7134516a44732e029f230e25e0ebc8f7e522",
       "package": "eu.kanade.tachiyomi.extension.all.onisaga"
     },
     ":src:all:tachidesk": {
-      "hash": "f8e55484d1c7372b3d6af278b97596e5d51b9a752cd0755c7a1a42b33ef1627b",
+      "hash": "5cd0edc534a86dcd0d5e3dae113bdd5adc550856f319f7d709c0b4eeb583cb9a",
       "package": "eu.kanade.tachiyomi.extension.all.tachidesk"
     },
     ":src:all:yaoimangaonline": {
-      "hash": "1b913e68c24c5c7e44f3003b496a63b7b455f87cd93115d579016e28af78f5e2",
+      "hash": "19b16313d4e946ca7a3bce4ff094eaf23ff4de0a59bd9175f27c73c42617210f",
       "package": "eu.kanade.tachiyomi.extension.all.yaoimangaonline"
     },
     ":src:en:allanime": {
-      "hash": "7a17b6f53a7e045eaafb926951b4b12edd884cca0ca5037728ce3ef5602da034",
+      "hash": "de548991480c970508cbec8df380a01caeb5123f16fef5f0ec82208f515b6325",
       "package": "eu.kanade.tachiyomi.extension.en.allanime"
     },
     ":src:en:asurascans": {
-      "hash": "67c91987ffbb444e51f7e549b336471976ce154f633147eaa9170674d9c663d4",
+      "hash": "13afbc994f50ad5674d9b7d0b69a78b6d2bbf5a0977a9efca4fb23f380353562",
       "package": "eu.kanade.tachiyomi.extension.en.asurascans"
     },
     ":src:en:atsumaru": {
-      "hash": "978376cce6ff896fce890bb542b43f82ba0f21bc2a48fb14d7a219b1bc5391c2",
+      "hash": "e3f80156b20c52015721fb26096fd5b80e5f5bc68f988c8db79f9b716f8b177c",
       "package": "eu.kanade.tachiyomi.extension.en.atsumaru"
     },
     ":src:en:comix": {
-      "hash": "106a162c061ecdda118eb7e291714c1be3a006627f7cc08de4fa706df3125452",
+      "hash": "9924368be8a4bc9918c6f5514478d08106e9644d354e26fc60b15be6cef48e2a",
       "package": "eu.kanade.tachiyomi.extension.en.comix"
     },
     ":src:en:mangacloud": {
-      "hash": "9a044c220b1552385bc097523047dc7f315e424e1239037787e747c21f680060",
+      "hash": "359f04c7d240892fb9313b2e7d25139df6fa399c7e2510a1e5309a65316c1fef",
       "package": "eu.kanade.tachiyomi.extension.en.mangacloud"
     },
     ":src:en:mangafox": {
-      "hash": "b78dd7def1a46a34332a33dd03368f3ad9cccdda322ee188906ca0c13cb93012",
+      "hash": "3eb7fafe8fe3eed27fa5f3c4e170f29d07bcbf508e09e365ed6aa5582f896a3d",
       "package": "eu.kanade.tachiyomi.extension.en.mangafox"
     },
     ":src:en:toonily": {
-      "hash": "70585e6cf1f63a870f12384c28eb984bb1fbe25db08a7373229d1975aa4459f9",
+      "hash": "f593f7f17b95d1060417c69eea53cd45eebd762c5b1b0884a67e25006eab6df7",
       "package": "eu.kanade.tachiyomi.extension.en.toonily"
     },
     ":src:en:weebcentral": {
-      "hash": "cdeb88393a31c7942747ac6b39e08e76ea9263319cee852bd0bbb619c5ba6bc3",
+      "hash": "431436c6b48edfcdd5f04dae27a902c6b8c8f6baf869d215558ec2f13c8bae3a",
       "package": "eu.kanade.tachiyomi.extension.en.weebcentral"
     }
   },
-  "sha": "09991b34d558a9e56a083b9d115d9deb00014c49"
+  "sha": "df97a6571ea57f740ea50a551d993e176b1b2d0b"
 }
