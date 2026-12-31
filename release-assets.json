@@ -131,12 +131,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.atsumaru": {
     "apk": {
-      "name": "tachiyomi-en.atsumaru-v1.6.38.apk",
-      "sha256": "6328f4408d1aa6f1c3fe16d325e1434bdb5f92315db4b36ee91f89efa81e6e2e"
+      "name": "tachiyomi-en.atsumaru-v1.6.39.apk",
+      "sha256": "b2a763e5a6f60f5bc1e4acd6be0e02aeacd5541333ee8fd34c612da3b9892377"
     },
     "jar": {
-      "name": "tachiyomi-en.atsumaru-v1.6.38.jar",
-      "sha256": "cf92e1d5ef3b19be21d722a8b70b1cc7d23c42310f747b2dd3370a00d5ee231f"
+      "name": "tachiyomi-en.atsumaru-v1.6.39.jar",
+      "sha256": "155ff813a563bdb29c86ff09bfa4099fe7f8bba36014228cc122e6dbf833c4c2"
     }
   },
   "eu.kanade.tachiyomi.extension.en.chikari": {
@@ -181,12 +181,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.mangafox": {
     "apk": {
-      "name": "tachiyomi-en.mangafox-v1.6.13.apk",
-      "sha256": "10ec6f36c7561c61fc42687e20a2a3c5b149d9c82073d30c62c91b93cac04e1c"
+      "name": "tachiyomi-en.mangafox-v1.6.14.apk",
+      "sha256": "cdfe90d3083558e1c2f23851188d9b75b70c3820b0c97e24f5c2e635625e264e"
     },
     "jar": {
-      "name": "tachiyomi-en.mangafox-v1.6.13.jar",
-      "sha256": "6a136185ef78a8ccc3e86ab967f54165ae6924405d84936d6d059bf83a8f876c"
+      "name": "tachiyomi-en.mangafox-v1.6.14.jar",
+      "sha256": "25c4b059783a3547683f3e2e22c88486da5d35e83d6ac87fbd4ebd40efeeaa70"
     }
   },
   "eu.kanade.tachiyomi.extension.en.mangago": {
@@ -202,7 +202,7 @@
   "eu.kanade.tachiyomi.extension.en.toonily": {
     "apk": {
       "name": "tachiyomi-en.toonily-v1.6.90.apk",
-      "sha256": "7a0ab3a3d0295ca78617fe76aeef70ff5eb436a6a37cb9f8fbb8916706cb1ae9"
+      "sha256": "c3c7d1e53c164008debb389a8abb745bd738513a3a57a71306b70d188fcdc2c1"
     },
     "jar": {
       "name": "tachiyomi-en.toonily-v1.6.90.jar",
