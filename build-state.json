@@ -13,7 +13,7 @@
     "apk/tachiyomi-all.yaoime-v1.6.7.apk": "1bfa520e20298a691e8defaee33fb4bca803a71fcd2008c59fd393ef3efe8b4a",
     "apk/tachiyomi-en.allanime-v1.6.44.apk": "904f155be2c011b0b7559db8e761f362edf1eee741fc0155ad7ef618a896eab5",
     "apk/tachiyomi-en.asurascans-v1.6.81.apk": "9ffa0a59522ad4b1ff95fb2fdcb8ed7febcd8f5541f527bd34dcc564a157dbe6",
-    "apk/tachiyomi-en.atsumaru-v1.6.39.apk": "b2a763e5a6f60f5bc1e4acd6be0e02aeacd5541333ee8fd34c612da3b9892377",
+    "apk/tachiyomi-en.atsumaru-v1.6.40.apk": "bc03b26e4b7bf7b2196a43a26721208cb9004f9169442d60d0e2b814a6bee177",
     "apk/tachiyomi-en.chikari-v1.6.6.apk": "85aeab8f2c4aaa2275b677bc63de0369d2aabd3b6b25b87d5f4978b3ac459097",
     "apk/tachiyomi-en.comix-v1.6.79.apk": "62f884b787135ab5ff78716d863c3bd65d870f650c1ca20acb5b7408d319264b",
     "apk/tachiyomi-en.mangacloud-v1.6.12.apk": "aa21c515077a951781313707a3f95c61e7aa7692dbe3fe2da302392b14cde689",
@@ -46,8 +46,8 @@
     "icons/en.toonily.png": "0d7c9416e19a873182b8c05e02e38281bcb786fc7eff8698ae860c28af88bc95",
     "icons/en.toonkotsu.png": "b59c334e094039ba9e1464dcf850d54aa208a31a0439f2cd96b3504485f2c576",
     "icons/en.weebcentral.png": "25b4f38efe3dcd4ae9571cd14a3d4cec37edb16b9c2441e466cc192f6e4e880e",
-    "index.json": "b71cbbfb27e13fc1d78d31558886a168fab9b3acbb57984c17406a0e9ef15999",
-    "index.pb": "b2fe43960780c719a16c945a5c182bcf00ec2b984b9f3b8d6ec995819cb6b764",
+    "index.json": "24f0bdea9285bc57faa084dcdedf10f016bb04f7b43b7d08a9f31cbd77625d49",
+    "index.pb": "60aed4fff6ed9326f2195281dbe530b1f27eb39a5ad4089c5be3b83e148f4346",
     "jar/tachiyomi-all.comicklive-v1.6.18.jar": "6019c0cfd9b8db64a1ca456d8cf03c82c0915b693af521292190416741f2080f",
     "jar/tachiyomi-all.kagane-v1.6.52.jar": "8ff906ca5ce38de880226bb52c0327033f2f16ee18cb1e7e9005bd642fa8cd1d",
     "jar/tachiyomi-all.komga-v1.6.80.jar": "96d66e6549ddf224172bde9179506e3c3143ab2e0976678be0cd3b78ff4a0fa3",
@@ -61,7 +61,7 @@
     "jar/tachiyomi-all.yaoime-v1.6.7.jar": "426a9042daaaf2ebe5f3e88423b49615aae865c4540e9f2727464eef967a9412",
     "jar/tachiyomi-en.allanime-v1.6.44.jar": "858376fb38f24bd3214f748c69328b739bb6df52fe497ac4b22554c97fd937e1",
     "jar/tachiyomi-en.asurascans-v1.6.81.jar": "9eb9807db692e1d8096836300c288d3aa3787a18dce4a3b166251ad738f84130",
-    "jar/tachiyomi-en.atsumaru-v1.6.39.jar": "155ff813a563bdb29c86ff09bfa4099fe7f8bba36014228cc122e6dbf833c4c2",
+    "jar/tachiyomi-en.atsumaru-v1.6.40.jar": "464351ff74447c2ca47d464a6289f019f5c855b3b98c5c335c4a5c8d60f8b6d3",
     "jar/tachiyomi-en.chikari-v1.6.6.jar": "3c86ab5a3965d29a27d8afb3fe3030ef55f5af5869567630b46a53afffcbf306",
     "jar/tachiyomi-en.comix-v1.6.79.jar": "2d3a14d54a81c7ee60034cb0cd6cee2f35a208c2f367792faaa96748101f7589",
     "jar/tachiyomi-en.mangacloud-v1.6.12.jar": "2e225980966a3ee0f2bbac35751b484b448c263473385f18f352c9bf949be7e8",
@@ -71,7 +71,7 @@
     "jar/tachiyomi-en.toonily-v1.6.90.jar": "d892687b5fb34a230bddec2e56ff9258bad7989d45bff943941a20daa81d09d2",
     "jar/tachiyomi-en.toonkotsu-v1.6.14.jar": "36fe5baa9b3b54ccb9beef937ac2b8ae5fc4cd71da896411c078702e7f69c41d",
     "jar/tachiyomi-en.weebcentral-v1.6.38.jar": "9536eaaaa758b91914189dafebc6a05f6b2a2c87b08b679c4de4ac4cc1d0c421",
-    "release-assets.json": "0e06838d32236f7c108afebfb66aec5d19a37d37e7aa11129713137e26926017"
+    "release-assets.json": "8f4f68fccf29ce40c81a76f7645bbb57b4dd689cc63480e524e9aa028bfce2f8"
   },
   "key": "918d2fe323ac2b62843ff2eda81a5d76923e5b402ca1349c3408accd0c52aded",
   "modules": {
@@ -132,7 +132,7 @@
       "package": "eu.kanade.tachiyomi.extension.en.asurascans"
     },
     ":src:en:atsumaru": {
-      "hash": "44d608f10988ffdf7af4bc50b9c474023196f21b14d246ea1b54d3ee7e3cd584",
+      "hash": "ba4ad1abe615df275709f67620708c13744f3583a71c57539abd5afd509cb948",
       "package": "eu.kanade.tachiyomi.extension.en.atsumaru"
     },
     ":src:en:chikari": {
@@ -168,5 +168,5 @@
       "package": "eu.kanade.tachiyomi.extension.en.weebcentral"
     }
   },
-  "sha": "ade54a8c5b02e5f8ac1d7a6b97f1d2d181ced977"
+  "sha": "868797a5984b2a441857b9f4c905f824940b513e"
 }

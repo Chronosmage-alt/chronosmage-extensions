@@ -131,12 +131,12 @@
   },
   "eu.kanade.tachiyomi.extension.en.atsumaru": {
     "apk": {
-      "name": "tachiyomi-en.atsumaru-v1.6.39.apk",
-      "sha256": "b2a763e5a6f60f5bc1e4acd6be0e02aeacd5541333ee8fd34c612da3b9892377"
+      "name": "tachiyomi-en.atsumaru-v1.6.40.apk",
+      "sha256": "bc03b26e4b7bf7b2196a43a26721208cb9004f9169442d60d0e2b814a6bee177"
     },
     "jar": {
-      "name": "tachiyomi-en.atsumaru-v1.6.39.jar",
-      "sha256": "155ff813a563bdb29c86ff09bfa4099fe7f8bba36014228cc122e6dbf833c4c2"
+      "name": "tachiyomi-en.atsumaru-v1.6.40.jar",
+      "sha256": "464351ff74447c2ca47d464a6289f019f5c855b3b98c5c335c4a5c8d60f8b6d3"
     }
   },
   "eu.kanade.tachiyomi.extension.en.chikari": {
